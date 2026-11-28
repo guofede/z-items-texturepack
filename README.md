@@ -106,9 +106,9 @@ Su 1.21.8 non usare la fork di CIT Resewn per 1.21.8: mostra blocchi glitchati.
 |---|---|
 | Absoluzione, Lama Natalizia, Sciabola del Titano, Spada di Cupido, Spada di Napoleone, Spezzarealtà, Ultimo Ricordo, Yami no Hibiki | iron_sword |
 | Castigo, Condanna Eterna, Fine della Misericordia, Picco Glaciale | diamond_sword |
-| Pugnale del Faraone Ramses, Pungiglione di Gaia, Satanic, Sciabola d'Abbordaggio, Spadone del Colosso Dormiente, Viperia | golden_sword |
+| Carneficina Oscura, Lama della Fame Eterna, Mordente, Pugnale del Faraone Ramses, Pungiglione di Gaia, Satanic, Sciabola d'Abbordaggio, Sepulchria, Spadone del Colosso Dormiente, Tenebra Vorace, Viperia | golden_sword |
 | Onyx del Vuoto | stone_sword |
-| Croce del Deserto, Delirium, Excalibur, Fendente Oscuro, Ferrum Aeternum, Frattura dell'Unità, Furia, GingerBeard, Giudice del Nilo, Giudizio del Mietitore, Gladius Imperatoris, Ira del Colosso, L'Ira di Dreamweaver, Lama degli Spiriti Antichi, Lama del Faraone, Lama di Marte, Oblivion, Onirica, Ordine Supremo, PhantomLight, Pugio, Pugnale di Cleopatra, Redenzione Perduta, Scacciafantasmi, Scorpione, Secutor, Setekh, Sogno di Alessandria, Spezza Fato, StarLight, Sterminatore di Kemet, Vindicta, Zanna del Sangue Versato, Zanna di Anubi | netherite_sword |
+| Croce del Deserto, Delirium, Excalibur, Fendente Oscuro, Ferrum Aeternum, Frattura dell'Unità, Furia, GingerBeard, Giudice del Nilo, Giudizio del Mietitore, Gladius Imperatoris, Ira del Colosso, L'Ira di Dreamweaver, Lama degli Spiriti Antichi, Lama del Faraone, Lama di Marte, Oblivion, Onirica, Ordine Supremo, PhantomLight, Pugio, Pugnale di Cleopatra, Redenzione Perduta, Scacciafantasmi, Scorpione, Secutor, Setekh, Sogno di Alessandria, Spezza Fato, StarLight, Sterminatore di Kemet, Vindicta, Zanna del Lich, Zanna del Sangue Versato, Zanna di Anubi | netherite_sword |
 | Bisturi Arrugginito | shears |
 | Apocalisse (stocco 3D) | player_head |
 
@@ -118,7 +118,7 @@ Su 1.21.8 non usare la fork di CIT Resewn per 1.21.8: mostra blocchi glitchati.
 |---|---|
 | Ascia del Paradosso, Ascia della Sabbia Eterna, Chimera, Decollator, Grande Ascia dell'Inferno, Schiaccia Carne (martello 3D) | netherite_axe |
 | Decapitatrice, Guardiano delle Ombre (martello 3D) | diamond_axe |
-| Falce Faraonica | golden_axe |
+| Decadence, Falce Faraonica | golden_axe |
 | Falce del Mietitore | iron_hoe |
 | Falce di Pyramid | netherite_hoe |
 
@@ -126,8 +126,8 @@ Su 1.21.8 non usare la fork di CIT Resewn per 1.21.8: mostra blocchi glitchati.
 
 | Nome | Item base |
 |---|---|
-| Arco Acchiappa Sogni, Arco di Cupido, Occhio del Falco, Omega, Sagitta Divina | bow |
-| Balista Minor, Maledizione della Sabbia | crossbow |
+| Arco Acchiappa Sogni, Arco di Cupido, Occhio del Falco, Omega, Sagitta Divina, Sussurro Funebre | bow |
+| Balista Minor, Maledizione della Sabbia, Ossidardo | crossbow |
 | Primo peccato | carrot_on_a_stick |
 
 ### Scudi
@@ -139,7 +139,7 @@ Scutum Aegis, Sepolcro Vivente — tutti su `shield`.
 
 | Nome | Item base |
 |---|---|
-| Illusio, Sussurro di Ra, Vox Sibyllae | netherite_hoe |
+| Illusio, Spine Funeste, Sussurro di Ra, Vox Sibyllae | netherite_hoe |
 | Ramo della Vita (3D, animato) | wooden_hoe |
 | Bastoncino di Zucchero, Big White Wand, Senza Tempo per Spiegare | blaze_rod |
 | Spara Ghiaccio | diamond_hoe |
