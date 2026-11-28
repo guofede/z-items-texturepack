@@ -108,7 +108,7 @@ Su 1.21.8 non usare la fork di CIT Resewn per 1.21.8: mostra blocchi glitchati.
 | Castigo, Condanna Eterna, Fine della Misericordia, Picco Glaciale | diamond_sword |
 | Pugnale del Faraone Ramses, Pungiglione di Gaia, Satanic, Sciabola d'Abbordaggio, Spadone del Colosso Dormiente, Viperia | golden_sword |
 | Onyx del Vuoto | stone_sword |
-| Croce del Deserto, Delirium, Excalibur, Fendente Oscuro, Ferrum Aeternum, Frattura dell'Unità, Furia, GingerBeard, Giudizio del Mietitore, Gladius Imperatoris, Ira del Colosso, L'Ira di Dreamweaver, Lama degli Spiriti Antichi, Lama del Faraone, Lama di Marte, Oblivion, Onirica, Ordine Supremo, PhantomLight, Pugio, Pugnale di Cleopatra, Redenzione Perduta, Scacciafantasmi, Scorpione, Secutor, Setekh, Sogno di Alessandria, Spezza Fato, StarLight, Vindicta, Zanna del Sangue Versato, Zanna di Anubi | netherite_sword |
+| Croce del Deserto, Delirium, Excalibur, Fendente Oscuro, Ferrum Aeternum, Frattura dell'Unità, Furia, GingerBeard, Giudice del Nilo, Giudizio del Mietitore, Gladius Imperatoris, Ira del Colosso, L'Ira di Dreamweaver, Lama degli Spiriti Antichi, Lama del Faraone, Lama di Marte, Oblivion, Onirica, Ordine Supremo, PhantomLight, Pugio, Pugnale di Cleopatra, Redenzione Perduta, Scacciafantasmi, Scorpione, Secutor, Setekh, Sogno di Alessandria, Spezza Fato, StarLight, Sterminatore di Kemet, Vindicta, Zanna del Sangue Versato, Zanna di Anubi | netherite_sword |
 | Bisturi Arrugginito | shears |
 | Apocalisse (stocco 3D) | player_head |
 
@@ -126,7 +126,7 @@ Su 1.21.8 non usare la fork di CIT Resewn per 1.21.8: mostra blocchi glitchati.
 
 | Nome | Item base |
 |---|---|
-| Arco Acchiappa Sogni, Arco di Cupido, Omega, Sagitta Divina | bow |
+| Arco Acchiappa Sogni, Arco di Cupido, Occhio del Falco, Omega, Sagitta Divina | bow |
 | Balista Minor, Maledizione della Sabbia | crossbow |
 | Primo peccato | carrot_on_a_stick |
 
