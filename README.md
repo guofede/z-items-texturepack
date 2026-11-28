@@ -105,7 +105,7 @@ Su 1.21.8 non usare la fork di CIT Resewn per 1.21.8: mostra blocchi glitchati.
 | Nome | Item base |
 |---|---|
 | Absoluzione, Katana del Ronin, Lama Natalizia, Sciabola del Titano, Spada di Cupido, Spada di Napoleone, Spezzarealtà, Ultimo Ricordo, Yami no Hibiki | iron_sword |
-| Castigo, Condanna Eterna, Fine della Misericordia, Picco Glaciale, Pugnale d'Élite | diamond_sword |
+| Castigo, Condanna Eterna, Eco delle Rune Perdute, Fato Inciso, Fine della Misericordia, Picco Glaciale, Pugnale d'Élite, Spadone del Dominio Fratturato | diamond_sword |
 | Carneficina Oscura, Giudizio Divino, Lama della Fame Eterna, Mordente, Pugnale del Faraone Ramses, Pungiglione di Gaia, Satanic, Sciabola d'Abbordaggio, Sepulchria, Spada Regale, Spadone del Colosso Dormiente, Tenebra Vorace, Viperia | golden_sword |
 | Onyx del Vuoto | stone_sword |
 | Croce del Deserto, Delirium, Excalibur, Fendente Oscuro, Ferrum Aeternum, Frattura dell'Unità, Furia, GingerBeard, Giudice del Nilo, Giudizio del Mietitore, Gladius Imperatoris, Ira del Colosso, L'Ira di Dreamweaver, Lama degli Spiriti Antichi, Lama del Faraone, Lama di Marte, Oblivion, Onirica, Ordine Supremo, PhantomLight, Pugio, Pugnale di Cleopatra, Redenzione Perduta, Scacciafantasmi, Scorpione, Secutor, Setekh, Sogno di Alessandria, Spezza Fato, StarLight, Sterminatore di Kemet, Vindicta, Zanna del Lich, Zanna del Sangue Versato, Zanna di Anubi | netherite_sword |
@@ -116,7 +116,7 @@ Su 1.21.8 non usare la fork di CIT Resewn per 1.21.8: mostra blocchi glitchati.
 
 | Nome | Item base |
 |---|---|
-| Ascia del Paradosso, Ascia della Sabbia Eterna, Chimera, Decollator, Grande Ascia dell'Inferno, Schiaccia Carne (martello 3D) | netherite_axe |
+| Ascia del Paradosso, Ascia della Sabbia Eterna, Chimera, Decollator, Distruggi Foreste, Grande Ascia dell'Inferno, Schiaccia Carne (martello 3D) | netherite_axe |
 | Ascia del Berserker, Decapitatrice, Guardiano delle Ombre (martello 3D) | diamond_axe |
 | Colpo Brutale, Decadence, Falce Faraonica | golden_axe |
 | Falce del Mietitore | iron_hoe |
@@ -167,6 +167,8 @@ Scutum Aegis, Sepolcro Vivente — tutti su `shield`.
 | Piccone di Enlin | golden_pickaxe |
 | Frangi Roccia | diamond_pickaxe |
 | Pala del Condottiero | diamond_shovel |
+| Frattura Totale | netherite_pickaxe |
+| Terra Obbediente | netherite_shovel |
 | Pietracciaio | iron_ingot |
 | Pietradura | prismarine_shard |
 | Pietralama | ghast_tear |
