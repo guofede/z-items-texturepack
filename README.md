@@ -106,7 +106,7 @@ Su 1.21.8 non usare la fork di CIT Resewn per 1.21.8: mostra blocchi glitchati.
 |---|---|
 | Absoluzione, Katana del Ronin, Lama del Prodigo, Lama Natalizia, Sciabola del Titano, Spada di Cupido, Spada di Napoleone, Spezzarealtà, Ultimo Ricordo, Yami no Hibiki | iron_sword |
 | Castigo, Condanna Eterna, Eco delle Rune Perdute, Fato Inciso, Fine della Misericordia, Picco Glaciale, Pugnale d'Élite, Spadone del Dominio Fratturato | diamond_sword |
-| Carneficina Oscura, Drang, Eretico, Fendente del IV° Sefarino, Giudizio Divino, Lama della Fame Eterna, Mordente, Pugnale del Faraone Ramses, Pungiglione di Gaia, Satanic, Sciabola d'Abbordaggio, Sepulchria, Spada Regale, Spadone del Colosso Dormiente, Tenebra Vorace, Viperia | golden_sword |
+| Carneficina Oscura, Drang, Eretico, Fendente del IV° Sefarino, Giudizio Divino, Lama della Fame Eterna, Lama Sferzante, Mordente, Pugnale del Faraone Ramses, Pungiglione di Gaia, Satanic, Sciabola d'Abbordaggio, Sepulchria, Spada Regale, Spadone del Colosso Dormiente, Tenebra Vorace, Viperia | golden_sword |
 | Onyx del Vuoto | stone_sword |
 | Croce del Deserto, Delirium, Excalibur, Fendente Oscuro, Ferrum Aeternum, Frattura dell'Unità, Furia, GingerBeard, Giudice del Nilo, Giudizio del Mietitore, Gladius Imperatoris, Ira del Colosso, L'Ira di Dreamweaver, Lama degli Spiriti Antichi, Lama del Faraone, Lama di Marte, Oblivion, Onirica, Ordine Supremo, PhantomLight, Pugio, Pugnale di Cleopatra, Redenzione Perduta, Scacciafantasmi, Scorpione, Secutor, Setekh, Sogno di Alessandria, Spezza Fato, StarLight, Sterminatore di Kemet, Vindicta, Zanna del Lich, Zanna del Sangue Versato, Zanna di Anubi | netherite_sword |
 | Bisturi Arrugginito | shears |
@@ -118,7 +118,7 @@ Su 1.21.8 non usare la fork di CIT Resewn per 1.21.8: mostra blocchi glitchati.
 |---|---|
 | Ascia del Paradosso, Ascia della Sabbia Eterna, Chimera, Decollator, Distruggi Foreste, Grande Ascia dell'Inferno, Schiaccia Carne (martello 3D) | netherite_axe |
 | Ascia del Berserker, Decapitatrice, Guardiano delle Ombre (martello 3D) | diamond_axe |
-| Colpo Brutale, Decadence, Falce Faraonica | golden_axe |
+| Colpo Brutale, Decadence, Falce Faraonica, Gioiello dei Caraibi | golden_axe |
 | Falce del Mietitore | iron_hoe |
 | Falce di Pyramid | netherite_hoe |
 
@@ -140,7 +140,7 @@ Scutum Aegis, Sepolcro Vivente — tutti su `shield`.
 
 | Nome | Item base |
 |---|---|
-| Illusio, Spine Funeste, Sussurro di Ra, Vox Sibyllae | netherite_hoe |
+| Illusio, Scettro delle Anime, Spine Funeste, Sussurro di Ra, Vox Sibyllae | netherite_hoe |
 | Potere Antico | golden_hoe |
 | Ramo della Vita (3D, animato) | wooden_hoe |
 | Bastoncino di Zucchero, Big White Wand, Senza Tempo per Spiegare | blaze_rod |
