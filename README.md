@@ -104,9 +104,9 @@ Su 1.21.8 non usare la fork di CIT Resewn per 1.21.8: mostra blocchi glitchati.
 
 | Nome | Item base |
 |---|---|
-| Absoluzione, Katana del Ronin, Lama Natalizia, Sciabola del Titano, Spada di Cupido, Spada di Napoleone, Spezzarealtà, Ultimo Ricordo, Yami no Hibiki | iron_sword |
+| Absoluzione, Katana del Ronin, Lama del Prodigo, Lama Natalizia, Sciabola del Titano, Spada di Cupido, Spada di Napoleone, Spezzarealtà, Ultimo Ricordo, Yami no Hibiki | iron_sword |
 | Castigo, Condanna Eterna, Eco delle Rune Perdute, Fato Inciso, Fine della Misericordia, Picco Glaciale, Pugnale d'Élite, Spadone del Dominio Fratturato | diamond_sword |
-| Carneficina Oscura, Giudizio Divino, Lama della Fame Eterna, Mordente, Pugnale del Faraone Ramses, Pungiglione di Gaia, Satanic, Sciabola d'Abbordaggio, Sepulchria, Spada Regale, Spadone del Colosso Dormiente, Tenebra Vorace, Viperia | golden_sword |
+| Carneficina Oscura, Drang, Eretico, Fendente del IV° Sefarino, Giudizio Divino, Lama della Fame Eterna, Mordente, Pugnale del Faraone Ramses, Pungiglione di Gaia, Satanic, Sciabola d'Abbordaggio, Sepulchria, Spada Regale, Spadone del Colosso Dormiente, Tenebra Vorace, Viperia | golden_sword |
 | Onyx del Vuoto | stone_sword |
 | Croce del Deserto, Delirium, Excalibur, Fendente Oscuro, Ferrum Aeternum, Frattura dell'Unità, Furia, GingerBeard, Giudice del Nilo, Giudizio del Mietitore, Gladius Imperatoris, Ira del Colosso, L'Ira di Dreamweaver, Lama degli Spiriti Antichi, Lama del Faraone, Lama di Marte, Oblivion, Onirica, Ordine Supremo, PhantomLight, Pugio, Pugnale di Cleopatra, Redenzione Perduta, Scacciafantasmi, Scorpione, Secutor, Setekh, Sogno di Alessandria, Spezza Fato, StarLight, Sterminatore di Kemet, Vindicta, Zanna del Lich, Zanna del Sangue Versato, Zanna di Anubi | netherite_sword |
 | Bisturi Arrugginito | shears |
@@ -126,13 +126,14 @@ Su 1.21.8 non usare la fork di CIT Resewn per 1.21.8: mostra blocchi glitchati.
 
 | Nome | Item base |
 |---|---|
-| Arco Acchiappa Sogni, Arco di Cupido, Occhio del Falco, Omega, Sagitta Divina, Sussurro Funebre | bow |
+| Apostata, Arco Acchiappa Sogni, Arco di Cupido, Occhio del Falco, Omega, Sagitta Divina, Sussurro Funebre | bow |
 | Balista Minor, Maledizione della Sabbia, Ossidardo | crossbow |
 | Primo peccato | carrot_on_a_stick |
+| Verdetto di Kelgorath | lightning_rod |
 
 ### Scudi
 
-Custode della Cripta, Egida del Colosso, Guardia Reale, Presagio Rosso, Scudo del Sole Infranto, Scudo della Legione, Scudo di Cleopatra,
+Custode della Cripta, Egida del Colosso, Guardia Reale, Presagio Rosso, Scudo del Sole Infranto, Scudo dell'Avanguardia, Scudo della Legione, Scudo di Cleopatra,
 Scutum Aegis, Sepolcro Vivente — tutti su `shield`.
 
 ### Staffe e armi speciali
